@@ -663,5 +663,12 @@
     "desc": "Financial market data lookup, real-time stock quotes, historical ticker trends, and economic indicator queries.",
     "transport": "HTTP / Remote",
     "link": "https://mcpservers.org/"
+  },
+  {
+    "name": "Leadsets B2B Contact & Company Data",
+    "cat": "automation",
+    "desc": "Connects Claude to Leadsets via remote MCP to search 250M+ people and 80M+ companies, enrich records, verify work emails, and check hiring signals.",
+    "transport": "HTTP / Remote",
+    "link": "https://github.com/leadsets/leadsets-mcp"
   }
 ]
