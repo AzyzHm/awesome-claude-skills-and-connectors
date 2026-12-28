@@ -1293,6 +1293,13 @@ const CONNECTORS = [
     "link": "https://mcpservers.org/"
   },
   {
+    "name": "LinkedCamp",
+    "cat": "automation",
+    "desc": "Connects Claude to a LinkedCamp workspace to build LinkedIn and email campaigns, manage leads, triage the unified inbox and pull reports.",
+    "transport": "HTTP / Remote",
+    "link": "https://docs.linkedcamp.com/mcp/overview"
+  },
+  {
     "name": "Playwright MCP",
     "cat": "automation",
     "desc": "Headless browser automation executing web navigation, form interaction, visual assertions, and page scraping.",
