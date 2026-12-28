@@ -5,14 +5,14 @@
 <p align="center">
   <img alt="License MIT" src="https://img.shields.io/badge/license-MIT-1e3a2f">
   <img alt="Skills" src="https://img.shields.io/badge/skills-101-a9803f">
-  <img alt="Connectors" src="https://img.shields.io/badge/connectors-95-7a3b23">
+  <img alt="Connectors" src="https://img.shields.io/badge/connectors-96-7a3b23">
   <img alt="Categories" src="https://img.shields.io/badge/categories-5-1e3a2f">
   <img alt="PRs welcome" src="https://img.shields.io/badge/PRs-welcome-1e3a2f">
 </p>
 
 # Awesome Claude Skills and Connectors
 
-A curated, categorized archive of 101 Claude Skills and 95 MCP connectors, organized by domain so you can find the right tool for the job instead of scrolling through one long list.
+A curated, categorized archive of 101 Claude Skills and 96 MCP connectors, organized by domain so you can find the right tool for the job instead of scrolling through one long list.
 
 Browse it here as a table, or check out the **[interactive site](https://azyzhm.github.io/awesome-claude-skills-and-connectors/)** for search and filtering.
 
@@ -297,6 +297,7 @@ _Workflow orchestration, scheduling, browsing, and operational tooling._
 | [Google Maps Geospatial](https://github.com/modelcontextprotocol/servers) | Location geocoding, distance calculation, place detailing, and routing direction generation via Google Maps API. | Stdio / Node |
 | [MiniMax Media Generation](https://mcpservers.org/) | Connects Claude to MiniMax APIs for high-quality text-to-speech rendering, image generation, and video synthesis. | HTTP / Remote |
 | [Opsgenie Incident Manager](https://mcpservers.org/) | Triage operational alerts, query on-call schedules, escalate system outages, and post post-mortem notes. | HTTP / Remote |
+| [Peeve](https://docs.peeve.ai/mcp/overview) | AI customer support agent that replaces your help desk, or syncs with Zendesk, Freshdesk or Intercom for teams that keep theirs. Remote MCP server at https://mcp.peeve.ai/mcp. | HTTP / Remote |
 | [Playwright MCP](https://www.pomerium.com/blog/best-model-context-protocol-mcp-servers-in-2025) | Headless browser automation executing web navigation, form interaction, visual assertions, and page scraping. | Stdio / Node |
 | [Puppeteer Scraping MCP](https://github.com/modelcontextprotocol/servers) | Browser automation engine for web crawling, DOM extraction, PDF printing, and dynamic page rendering. | Stdio / Node |
 | [Sequential Thinking Server](https://github.com/modelcontextprotocol/servers) | Structured reflective reasoning server enabling dynamic, step-by-step problem-solving and plan adjustments. | Stdio / npx |

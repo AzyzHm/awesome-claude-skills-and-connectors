@@ -1403,5 +1403,12 @@ const CONNECTORS = [
     "desc": "Financial market data lookup, real-time stock quotes, historical ticker trends, and economic indicator queries.",
     "transport": "HTTP / Remote",
     "link": "https://mcpservers.org/"
+  },
+  {
+    "name": "Peeve",
+    "cat": "automation",
+    "desc": "AI customer support agent that replaces your help desk, or syncs with Zendesk, Freshdesk or Intercom for teams that keep theirs. Remote MCP server at https://mcp.peeve.ai/mcp.",
+    "transport": "HTTP / Remote",
+    "link": "https://docs.peeve.ai/mcp/overview"
   }
 ];
